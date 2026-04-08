@@ -1,0 +1,11 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/frumgiu/CustomFitnessApp-frontend.git
+
+[submodule "backend"]
+	path = backend
+	url = https://github.com/frumgiu/CustomFitnessApp-backend.git
+
+[submodule "ios-healthkit-app"]
+	path = ios-healthkit-app
+	url = https://github.com/frumgiu/CustomFitnessApp-healthbridge.git

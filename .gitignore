@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+*.env
+tokens.json
+db/strava_cache.db
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+CLAUDE.md
+ios-healthkit-app.md
+.claude/
